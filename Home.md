@@ -1,4 +1,4 @@
-# Bienvenid@s a la calculadora del ITE 😊 :scream:
+# Bienvenid@s a la calculadora del ITE 😊 
 
 
 ![](https://github.com/f941033/CalculadoraITT/blob/master/images/portada.png)
