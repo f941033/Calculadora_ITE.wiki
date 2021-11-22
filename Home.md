@@ -7,4 +7,4 @@
 
 [Suma](https://github.com/f941033/CalculadoraITT/wiki/Suma)
 
-[Resta](https://github.com/f941033/CalculadoraITT/wiki/Resta)
+[Resta](https://github.com/f941033/CalculadoraITT/wiki/Resta) :bowtie:
